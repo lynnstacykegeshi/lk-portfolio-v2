@@ -1,0 +1,41 @@
+[[main]]
+name = "Chi sono"
+url = "/#about"
+weight = 2
+
+[[main]]
+name = "Competenze"
+url = "/#skills"
+weight = 3
+
+[[main]]
+name = "Esperienza"
+url = "/#experience"
+weight = 4
+
+[[main]]
+name = "Contatti"
+url = "/#contact"
+weight = 5
+
+[[main]]
+name = "Tech Stack"
+url = "/#technical"
+weight = 4.5
+
+[[main]]
+name = "Blog"
+url = "/it/blog/"
+weight = 60
+
+[[main]]
+name = "Ingegneria"
+url = "/it/engineering/"
+weight = 50
+pre = "engineering"
+
+[[main]]
+name = "Contributi"
+url = "/it/contributions/"
+weight = 51
+pre = "contributions"

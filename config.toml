@@ -1,7 +1,7 @@
 # Hugo Site Configuration
-baseURL = "https://felipecordero.com"
+baseURL = "https://lk-portfolio-v2.pages.dev/"
 languageCode = "en-us"
-title = "Felipe Cordero"
+title = "Lynnstacy Kegeshi"
 theme = "careercanvas"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
@@ -12,78 +12,84 @@ defaultContentLanguageInSubdir = false
     languageName = "English"
     weight = 1
     [languages.en.params]
-      tagline = "Head of Technology at Fireraven. Securing every AI agent."
-      hero_description = "Head of Technology at Fireraven: hands-on tech leadership for FireGuard and RedRaven, with real-time policy enforcement, red-teaming, and auditor-ready compliance for LLM agents. I bridge CEO and product vision with AI systems engineering so enterprises can adopt agents safely and at scale."
-      hero_location = "Montréal, Canada"
-      resume_url = "/files/Felipe_Cordero_CV_ENG.pdf"
+      tagline = "Data Scientist. From complex data to meaningful intelligence."
+      hero_description = "I'm a data scientist with an MSc in Data Science from the University of Nairobi and a background in actuarial science. I use statistical methods, machine learning, deep learning and AI to analyse complex datasets, develop predictive models and build intelligent solutions."
+      hero_location = "Nairobi, Kenya"
+      resume_url = "/files/Lynnstacy_Kegeshi_CV.pdf"
       collab_tags = [
-        "Tech leadership & architecture",
-        "AI agent security & compliance",
-        "FireGuard & policy guardrails",
-        "Full-stack AI (Python / Next.js)",
-        "Enterprise AI adoption"
-      ]
-  [languages.es]
-    contentDir = "content/es"
-    languageName = "Español"
-    weight = 2
-    [languages.es.params]
-      tagline = "Head of Technology en Fireraven. Asegurando cada agente de IA."
-      hero_description = "Head of Technology en Fireraven: liderazgo técnico hands-on de FireGuard y RedRaven, con enforcement de políticas en tiempo real, red teaming y cumplimiento listo para auditoría para agentes LLM. Conecto la visión del CEO y del producto con la ingeniería de sistemas de IA para una adopción empresarial segura y a escala."
-      hero_location = "Montreal, Canadá"
-      resume_url = "/files/Felipe_Cordero_CV_ENG.pdf"
-      collab_tags = [
-        "Liderazgo técnico y arquitectura",
-        "Seguridad y cumplimiento de agentes IA",
-        "FireGuard y guardrails de políticas",
-        "IA full stack (Python / Next.js)",
-        "Adopción de IA empresarial"
+        "Machine Learning",
+        "Predictive Modelling",
+        "Reinforcement Learning",
+        "Statistical Analysis",
+        "Financial & Actuarial Analytics",
+        "Geospatial Data Science",
+        "Data Visualization"
       ]
   [languages.fr]
     contentDir = "content/fr"
     languageName = "Français"
-    weight = 3
+    weight = 2
     [languages.fr.params]
-      tagline = "Directeur de la technologie chez Fireraven. Sécuriser chaque agent IA."
-      hero_description = "Directeur de la technologie chez Fireraven : leadership technique hands-on pour FireGuard et RedRaven, avec enforcement de politiques en temps réel, red teaming et conformité prête pour l'audit pour agents LLM. Je relie la vision du CEO et du produit à l'ingénierie des systèmes IA pour une adoption entreprise sûre et à l'échelle."
-      hero_location = "Montréal, Canada"
-      resume_url = "/files/Felipe_Cordero_CV_FRE.pdf"
+      tagline = "Des données complexes à une intelligence porteuse de sens."
+      hero_description = "Je suis data scientist, titulaire d'un MSc en Data Science de l'Université de Nairobi, avec une formation en actuariat. J'utilise les méthodes statistiques, le machine learning, le deep learning et l'intelligence artificielle pour analyser des données complexes, développer des modèles prédictifs et créer des solutions intelligentes."      
+      hero_location = "Nairobi, Kenya"
+      resume_url = "/files/Lynnstacy_Kegeshi_CV.pdf"
       collab_tags = [
-        "Leadership tech et architecture",
-        "Sécurité et conformité des agents IA",
-        "FireGuard et guardrails de politiques",
-        "IA full stack (Python / Next.js)",
-        "Adoption de l'IA en entreprise"
+        "Apprentissage automatique",
+        "Modélisation prédictive",
+        "Apprentissage par renforcement",
+        "Analyse statistique",
+        "Analyse financière et actuarielle",
+        "Science des données géospatiales",
+        "Visualisation des données"
+      ]
+  [languages.it]
+    contentDir = "content/it"
+    languageName = "Italiano"
+    weight = 3
+    [languages.it.params]
+      tagline = "Dai dati complessi a una conoscenza significativa."
+      hero_description = "Sono una data scientist con una laurea magistrale in Data Science presso l'Università di Nairobi e una formazione in scienze attuariali. Utilizzo metodi statistici, machine learning, deep learning e intelligenza artificiale per analizzare dati complessi, sviluppare modelli predittivi e creare soluzioni intelligenti."
+      hero_location = "Nairobi, Kenya"
+      resume_url = "/files/Lynnstacy_Kegeshi_CV.pdf"
+      collab_tags = [
+        "Machine Learning",
+        "Modellazione predittiva",
+        "Apprendimento per rinforzo",
+        "Analisi statistica",
+        "Analisi finanziaria e attuariale",
+        "Data science geospaziale",
+        "Visualizzazione dei dati"
       ]
 
 [build]
   writeStats = true
 
 [params]
-name = "Felipe Cordero"
-firstName = "Felipe"
-lastName = "Cordero"
-email = "mail@felipecordero.com"
-profile_image = "/images/felipe-cordero-profile.jpg"
-author = "Felipe Cordero"
+name = "Lynnstacy Kegeshi"
+firstName = "Lynnstacy"
+lastName = "Kegeshi"
+email = "lynnstacykegeshi@gmail.com"
+profile_image = "/images/lk-profile.JPG"
+author = "Lynnstacy Kegeshi"
 
-og_image = "images/felipecordero-og.png"
+og_image = "images/lk-profile.JPG"
 
-description = "Head of Technology at Fireraven. Hands-on tech leadership for FireGuard and RedRaven: guardrails, security, and compliance for LLM agents, bridging product vision with AI systems engineering."
+description = "Data scientist with an MSc in Data Science from the University of Nairobi and an actuarial background, working in AI, machine learning, predictive modelling and financial analytics."
 
-linkedin_url = "https://www.linkedin.com/in/felipe-cordero-osorio"
-linkedin_text = "linkedin.com/in/felipe-cordero-osorio"
-github_url = "https://github.com/felipecordero"
-github_text = "github.com/felipecordero"
+linkedin_url = "https://www.linkedin.com/in/lynnstacy-kegeshi-b56985235/"
+linkedin_text = "linkedin.com/in/lynnstacy-kegeshi-b56985235"
+github_url = "https://github.com/lynnstacykegeshi"
+github_text = "github.com/lynnstacykegeshi"
 
-calendly_url = "https://calendly.com/correofelipecordero/30min"
+calendly_url = ""
 calendly_height = "700px"
 
-copyright = "Felipe Cordero"
+copyright = "Lynnstacy Kegeshi"
 
 
-resume_url_en = "/files/Felipe_Cordero_CV_ENG.pdf"
-resume_url_fr = "/files/Felipe_Cordero_CV_FRE.pdf"
+resume_url_en = "/files/Lynnstacy_Kegeshi_CV.pdf"
+resume_url_fr = "/files/Lynnstacy_Kegeshi_CV.pdf"
 resume_label = "View CV"
 
 # Form, Pexels, YouVersion: set in config or config.local.toml.
@@ -94,11 +100,11 @@ youversionappkey = ""
 
 [[params.social]]
 icon = "linkedin-in"
-url = "https://www.linkedin.com/in/felipe-cordero-osorio/"
+url = "https://www.linkedin.com/in/lynnstacy-kegeshi-b56985235/"
 
 [[params.social]]
 icon = "github"
-url = "https://github.com/felipecordero"
+url = "https://github.com/lynnstacykegeshi"
 
 sectionPagesMenu = 'main'
 
@@ -193,7 +199,6 @@ sectionPagesMenu = 'main'
 [params.youversion]
   [params.youversion.bible_ids]
     en = 3034
-    es = 3291
     fr = 93
 
 # Pexels hero backgrounds (queries only; API key in params above)

@@ -2,41 +2,41 @@
 title: "Skills"
 type: "homepage"
 intro: >-
-  Tech leadership for AI agent security platforms: LLM security and compliance design, full-stack delivery, and clear collaboration across product, security, and customers.
+  Combining machine learning, statistics, research and clear communication to
+  investigate complex challenges, generate evidence-based insights and support
+  informed decision-making.
 
 domains:
-  - icon: "brain"
-    title: "AI & Product Engineering"
-    description: "LLM agents, prompt and policy design, guardrails, runtime enforcement, red-teaming mindset, AI security, compliance-oriented product design, and scoping with PMs and customers."
-    devicon_class: "devicon-tensorflow-original colored"
+  - icon: "chart-line"
+    title: "Applied Data Science & Machine Learning"
+    description: "Translating real-world questions into analytical problems and building solutions in Python and R, including classification, molecular machine learning projects."
 
-  - icon: "code"
-    title: "Full-Stack AI Engineering"
-    description: "Python, FastAPI, Next.js/TypeScript, agents and RAG patterns, PostgreSQL and Supabase, testing, observability, GCP and modern deployment: an integrated toolkit for shipping reliable features."
-    devicon_class: "devicon-python-plain colored"
+  - icon: "book-open"
+    title: "Research & Evidence-Based Practice"
+    description: "Formulating research questions, evaluating evidence and interpreting findings within their limitations, including MSc research on traffic signal control for Nairobi CBD."
 
-  - icon: "lock"
-    title: "Product & Security Thinking"
-    description: "Requirements discovery, risk framing, security controls, auditability, and working with regulatory and compliance constraints, turning them into prioritized roadmaps and shipped features."
-    devicon_class: "devicon-react-original colored"
+  - icon: "lightbulb"
+    title: "Analytical Thinking & Problem Solving"
+    description: "Breaking down complex problems, evaluating assumptions, identifying methodological weaknesses and developing structured solutions, including designing validation strategies."
 
-  - icon: "tools"
-    title: "Structural Engineering & AEC"
-    description: "Deep background in structural design, BIM, and construction technology, grounding product decisions in how complex physical and organizational systems actually behave."
-    devicon_class: "devicon-docker-plain colored"
+  - icon: "scale-balanced"
+    title: "Statistical, Actuarial & Risk Perspective"
+    description: "Applying statistical testing and actuarial training in risk and uncertainty to evaluate alternatives and support sound decisions."
+
+  - icon: "chalkboard-teacher"
+    title: "Communication & Knowledge Translation"
+    description: "Translating complex findings into clear insights through reports and presentations, and adapting explanations to different audiences, including staff training on generative AI."
 
   - icon: "users"
-    title: "Collaboration & Leadership"
-    description: "Head of Technology at Fireraven: leading tech delivery for FireGuard and RedRaven; agile work with global distributed teams from discovery through release."
-    devicon_class: "devicon-github-original colored"
+    title: "Collaboration, Initiative & Leadership"
+    description: "Taking ownership, contributing to group projects, incorporating feedback and mentoring students through Technovation."
 
   - icon: "globe"
     title: "Languages & International Experience"
-    description: "Native Spanish; English (IELTS C1) and French (TCF B2) for international product and customer contexts."
-    devicon_class: "devicon-html5-plain colored"
+    description: "Fluent in English and Swahili, with intermediate French and Italian  Comfortable across different cultural, academic and professional environments."
 
-  - icon: "hands-helping"
-    title: "Community & Learning"
-    description: "Volunteer work and continuous learning, including the Academic Excellence Scholarship at Collège LaSalle Montréal."
-    devicon_class: "devicon-javascript-plain colored"
+  - icon: "graduation-cap"
+    title: "Community & Continuous Learning"
+    description: "Committed to ongoing development through independent research and applied projects and engaging in peer learning.
+"
 ---
